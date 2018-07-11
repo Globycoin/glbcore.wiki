@@ -83,9 +83,12 @@ Ctrl+o, enter and Ctrl+x
 **Start your masternode**
 
 9) Now, you need to finally start these things in this order
-– Start the daemon client in the VPS. First go back to your installed wallet directory, 
+– Start the daemon client in the VPS. First go back to your installed wallet directory,
+ 
 cd ~
+
 and then start the wallet using 
+
 ./globycoind
 
  
