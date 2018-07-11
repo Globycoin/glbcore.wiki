@@ -100,7 +100,7 @@ The following should appear:
 
 
 – Back in the VPS (remote wallet) and check masternode status
-./globycoind masternode status
+./globycoin-cli masternode status
 
 You should see something like:
 
