@@ -32,8 +32,8 @@ masternode outputs
 
 5) Still on the main computer, go into the Globycoin data directory, by default in Windows it’ll be
 %Appdata%/globycoin
-or Linux
-~
+or Linux (Ubuntu)
+~/.globycoin
 
 Find masternode.conf and add the following line to it:
 
@@ -53,7 +53,7 @@ Substitute it with your own values and without the “<>”s
     sudo apt-get install unzip libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev -y 
     sudo add-apt-repository ppa:bitcoin/bitcoin -y
     sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-pthreads-2.0-5 -y && wget https://github.com/Globycoin/glbcore/releases/download/1.0.0.0/Ubuntu1604.zip && unzip Ubuntu1604.zip
-./globycoind
+    ./globycoind
     
 
 Configuration Cont.
