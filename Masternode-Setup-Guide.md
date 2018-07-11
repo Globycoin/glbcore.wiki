@@ -93,9 +93,6 @@ and then start the wallet using
 
  
 Now, restart Control wallet, go to Masternode tab, select masternode and press "Start alias"
-startmasternode alias false <mymnalias>
-
-where <mymnalias> is the name of your masternode alias (without brackets)
 
 The following should appear:
 “Alias: <yourmasternodename>“ 
