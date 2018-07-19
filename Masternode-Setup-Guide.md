@@ -52,7 +52,7 @@ Substitute it with your own values and without the “<>”s
 
     sudo apt-get update
 
-    sudo apt-get install unzip libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev software-properties-common -y 
+    sudo apt-get install unzip nano libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev software-properties-common -y 
 
     sudo add-apt-repository ppa:bitcoin/bitcoin -y
 
