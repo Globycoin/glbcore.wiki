@@ -57,12 +57,14 @@ Substitute it with your own values and without the “<>”s
     sudo add-apt-repository ppa:bitcoin/bitcoin -y
 
     sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-pthreads-2.0-5 -y && wget https://github.com/Globycoin/glbcore/releases/download/1.0.0.0/Ubuntu1604.zip && unzip Ubuntu1604.zip
+
     ./globycoind
     
 
 Configuration Cont.
 
 7) Now on the VPS, edit the Globycoin configuration file:
+
     nano ~/.globycoin/globycoin.conf
 
   Make the config look like this:
