@@ -43,6 +43,7 @@ Open the Globycoin wallet again.
 Go to Masternodes tab, select masternode named MN and press Start.
 
 You should see the response:
+
 `Alias: MN`
 
 `Successfully started masternode`
