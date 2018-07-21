@@ -1,3 +1,3 @@
 Welcome to the glbcore wiki!
 
-[Masternode Setup Guide](https://github.com/Globycoin/glbcore/wiki/Masternode-Setup-Guide)
+[VPS Masternode Setup Guide](https://github.com/Globycoin/glbcore/wiki/VPS-Masternode-Setup-Guide)
