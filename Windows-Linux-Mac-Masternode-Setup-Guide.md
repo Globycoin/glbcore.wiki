@@ -33,6 +33,7 @@ Go to Tools -> Open Masternode Configuration File. Open the file in Notepad. The
 `MN yourpublicip:25000 yourprivatekeygeneratedearlier txhash outputidx` and replace yourpublicip, yourprivatekeygeneratedearlier, txhash and outputidx.
 
 It should look like `MN 40.214.115.106:25000 88TqnWpr53JfkxubvZtQZNkFVWpZ5KHewHNtXzQNwh1pzMpt84t 31e9733f33cc1e370957a6845bf013bd016c896907a9d6f7b97ee32c072ca182 0` . 
+![mnconf](https://imgur.com/nqg35ws)
 
 Now save and close the file.
 
