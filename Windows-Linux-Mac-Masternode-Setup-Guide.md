@@ -19,8 +19,8 @@ In the Console Debug window enter `masternode genkey` - this is your MASTERNODE 
 Go to Tools -> Open Wallet Configuration File. Open the file in Notepad. Then paste in the following two lines.
 
 `masternode=1`
-
 `masternodeprivkey=`
+`externalip=(yourlocalipaddress)`
 
 Paste your privkey generated in debug console after the equals sign of `masternodeprivkey=` to make it looks like masternodeprivkey=88TqnWpr53JfkxubvZtQZNkFVWpZ5KHewHNtXzQNwh1pzMpt84t . 
 
