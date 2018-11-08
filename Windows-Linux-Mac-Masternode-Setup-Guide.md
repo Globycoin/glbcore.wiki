@@ -10,9 +10,9 @@ Go to Tools -> Debug Console.
 
 In the Console window enter `getaccountaddress MN` and copy the result.
 
-This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit 1500000 coins to create a masternode.
+This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit 150,000 coins to create a masternode.
 
-Send 1500000 GLB exactly to this address. No more, no less.
+Send 150,000 GLB exactly to this address. No more, no less.
 
 In the Console Debug window enter `masternode genkey` - this is your MASTERNODE PRIVKEY.
 
@@ -30,11 +30,11 @@ In the Console Debug window enter `masternode outputs` these are your MASTERNODE
 
 Go to Tools -> Open Masternode Configuration File. Open the file in Notepad. Then paste:
 
-`MN yourpublicip:25000 yourprivatekeygeneratedearlier txhash outputidx` and replace yourpublicip, yourprivatekeygeneratedearlier, txhash and outputidx.
+`MN yourpublicip:23500 yourprivatekeygeneratedearlier txhash outputidx` and replace yourpublicip, yourprivatekeygeneratedearlier, txhash and outputidx.
 
 It should look like:
 
-`MN 40.214.115.106:25000 88TqnWpr53JfkxubvZtQZNkFVWpZ5KHewHNtXzQNwh1pzMpt84t 31e9733f33cc1e370957a6845bf013bd016c896907a9d6f7b97ee32c072ca182 0` . 
+`MN 40.214.115.106:23500 88TqnWpr53JfkxubvZtQZNkFVWpZ5KHewHNtXzQNwh1pzMpt84t 31e9733f33cc1e370957a6845bf013bd016c896907a9d6f7b97ee32c072ca182 0` . 
 
 
 Now save and close the file.
