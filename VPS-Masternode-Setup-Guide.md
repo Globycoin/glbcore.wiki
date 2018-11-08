@@ -5,8 +5,8 @@ You will need your server details for progressing through this guide.
 
 First the basic requirements:
 
-    1. 150 000 GLB
-    2. A main computer (Your everyday computer) – This will run the control wallet, hold your collateral 150 000 GLB and can be turned on and off without affecting the masternode.
+    1. 1500000 GLB
+    2. A main computer (Your everyday computer) – This will run the control wallet, hold your collateral 1500000 GLB and can be turned on and off without affecting the masternode.
     3. Masternode Server (VPS – The computer that will be on 24/7)
     4. A unique IP address for your VPS / Remote wallet
 
@@ -23,12 +23,12 @@ masternode genkey (This will be the masternode’s privkey. We’ll use this lat
 2) Using the control wallet still, enter the following command:
 getaccountaddress chooseAnyNameForYourMasternode
 
-3) Still in the control wallet, send 150 000 GLB to the address you generated in step 2 (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will autopopulate with the name you chose”, also make sure this is exactly 150 000 GLB; No less, no more.)
+3) Still in the control wallet, send 1500000 GLB to the address you generated in step 2 (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will autopopulate with the name you chose”, also make sure this is exactly 1500000 GLB; No less, no more.)
 – Be absolutely 100% sure that this is copied correctly. And then check it again. We cannot help you, if you send 150 000 GLB to an incorrect address.
 
 4) Still in the control wallet, enter the command into the console:
 masternode outputs
- (This gets the proof of transaction of sending 150 000 GLB)
+ (This gets the proof of transaction of sending 1500000 GLB)
 
 5) Still on the main computer, go into the Globycoin data directory, by default in Windows it’ll be
 %Appdata%/globycoin
