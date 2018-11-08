@@ -24,7 +24,7 @@ masternode genkey (This will be the masternode’s privkey. We’ll use this lat
 getaccountaddress chooseAnyNameForYourMasternode
 
 3) Still in the control wallet, send 1500000 GLB to the address you generated in step 2 (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will autopopulate with the name you chose”, also make sure this is exactly 1500000 GLB; No less, no more.)
-– Be absolutely 100% sure that this is copied correctly. And then check it again. We cannot help you, if you send 150 000 GLB to an incorrect address.
+– Be absolutely 100% sure that this is copied correctly. And then check it again. We cannot help you, if you send 1500000 GLB to an incorrect address.
 
 4) Still in the control wallet, enter the command into the console:
 masternode outputs
