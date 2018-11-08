@@ -12,7 +12,7 @@ In the Console window enter `getaccountaddress MN` and copy the result.
 
 This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit 150 000 coins to create a masternode.
 
-Send 150 000 GLB exactly to this address. No more, no less.
+Send 1500000 GLB exactly to this address. No more, no less.
 
 In the Console Debug window enter `masternode genkey` - this is your MASTERNODE PRIVKEY.
 
