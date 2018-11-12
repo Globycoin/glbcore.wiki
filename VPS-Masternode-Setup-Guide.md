@@ -106,6 +106,7 @@ The following should appear:
 
 
 – Back in the VPS (remote wallet) and check masternode status
+
 ./Ubuntu16.04/./globycoin-cli masternode status
 
 You should see something like:
