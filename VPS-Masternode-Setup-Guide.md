@@ -58,7 +58,7 @@ Substitute it with your own values and without the “<>”s
 
     sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/Globycoin/glbcore/releases/download/2.1.1.1/Ubuntu16.04.zip && unzip Ubuntu1604.zip
 
-    ./globycoind
+    ./Ubuntu16.04/./globycoind
     
 
 Configuration Cont.
@@ -95,7 +95,7 @@ cd ~
 
 and then start the wallet using 
 
-./globycoind
+./Ubuntu16.04/./globycoind
 
  
 Now, restart Control wallet, go to Masternode tab, select masternode and press "Start alias"
@@ -106,7 +106,7 @@ The following should appear:
 
 
 – Back in the VPS (remote wallet) and check masternode status
-./globycoin-cli masternode status
+./Ubuntu16.04/./globycoin-cli masternode status
 
 You should see something like:
 
