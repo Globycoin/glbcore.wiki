@@ -56,7 +56,7 @@ Substitute it with your own values and without the “<>”s
 
     sudo add-apt-repository ppa:bitcoin/bitcoin -y
 
-    sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/Globycoin/glbcore/releases/download/2.1.1.1/Ubuntu16.04.zip && unzip Ubuntu1604.zip
+    sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/Globycoin/glbcore/releases/download/2.1.1.1/Ubuntu16.04.zip && unzip Ubuntu16.04.zip
 
     ./Ubuntu16.04/./globycoind
     
